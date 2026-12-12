@@ -151,3 +151,10 @@ Twitter 수집에는 별도 API 접근 권한, 환경변수 및 Python 의존성
 - 기존 인증정보는 폐기 또는 교체해야 합니다. 의존성 업데이트 및 업로드 보안 검증이 필요합니다.
 
 자료 기준: 2023년 「슬기로운 집사생활」 최종 발표자료 (5, 8–13, 15–26, 29–60, 63–69페이지), 프로젝트 기획 및 설계 자료, 보존 소스코드.
+
+## Project Resources
+
+| 자료 | 링크 |
+|---|---|
+| 서비스 시연 영상 | [Service Demo](assets/service-demo.mp4) |
+| 최종 발표자료 | [Presentation](docs/project-presentation.pdf) |
